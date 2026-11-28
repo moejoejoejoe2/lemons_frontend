@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" class="lock">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#FFEC02">
+  <title>Country Lemons – Fresh Lemonades &amp; Japanese Cakes | Order Ahead &amp; Pickup</title>
+  <meta name="description" content="Order freshly squeezed lemonades and authentic Japanese cake slices from Country Lemons. Order ahead, pay conveniently via GCash, and pick up in store.">
+  <link rel="icon" type="image/jpeg" href="assets/img/logo.jpg">
+  <link rel="apple-touch-icon" href="assets/img/logo.jpg">
+
+  <!-- Open Graph / Social Share Metadata -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Country Lemons – Fresh Lemonades &amp; Japanese Cakes">
+  <meta property="og:description" content="Freshly squeezed lemonades and Japanese chiffon cake slices in Greater Lagro, Quezon City. Order ahead via GCash and pick up on the way.">
+  <meta property="og:image" content="assets/img/products/classic-lemonade.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Typography: Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Fraunces:ital,opsz,wght@1,9..144,500&display=swap" rel="stylesheet">
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css?v=9">
+
+  <noscript>
+    <style>
+      .ld { display: none !important; }
+      html.lock { overflow: auto !important; }
+    </style>
+  </noscript>
+</head>
+<body>
+  <!-- Accessible Skip Link -->
+  <a class="skip" href="#main">Skip to main content</a>
+
+  <!-- Customer Storefront Application Shell -->
+  <div id="app">
+    <!-- Customer Header -->
+    <header id="hd">
+      <div class="bar">
+        <a class="brand" href="#/" aria-label="Country Lemons Home">
+          <img id="logo-img" src="assets/img/logo.jpg" width="52" height="38" alt="Country Lemons Logo">
+          <div>
+            <b>Country Lemons</b>
+            <small>Freshly Squeezed Lemonade · Order Ahead</small>
+          </div>
+        </a>
+        <nav id="nav" aria-label="Primary Navigation"></nav>
+      </div>
+      <nav class="pills" id="pills" aria-label="Categories"></nav>
+    </header>
+
+    <!-- Main View Dynamic Container -->
+    <main id="main" tabindex="-1"></main>
+
+    <!-- Customer Footer -->
+    <footer id="ft">
+      <div class="wrap">
+        <div class="ft">
+          <div class="ft-brand">
+            <b>Country Lemons</b>
+            <p>Fresh hand-squeezed lemonades and authentic Japanese cake slices, prepared with care and ready on your arrival. Order ahead, pick up on the way.</p>
+            <div class="ft-social" aria-label="Connect and share">
+              <a href="https://www.facebook.com/" target="_blank" rel="noopener" aria-label="Country Lemons on Facebook" class="ft-soc-btn">Facebook</a>
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Country Lemons on Instagram" class="ft-soc-btn">Instagram</a>
+              <button type="button" data-action="share-store" class="ft-soc-btn">Share Store</button>
+            </div>
+          </div>
+
+          <nav aria-label="Footer Site Map">
+            <h4>Quick Links</h4>
+            <a class="ln" href="#/">Home</a>
+            <a class="ln" href="#/menu">Full Menu</a>
+            <a class="ln" href="#/menu/Lemonade">Fresh Lemonades</a>
+            <a class="ln" href="#/menu/Cake">Japanese Cakes</a>
+            <a class="ln" href="#/orders">Track My Orders</a>
+            <a class="ln" href="#/feedback">Customer Reviews</a>
+          </nav>
+
+          <div>
+            <h4>Store Pickup &amp; Contact</h4>
+            <span class="ln"><span>Pickup Counter</span><br>Esperanza St., Hilltop Mansion Heights, Greater Lagro, Quezon City · <a href="https://maps.app.goo.gl/WMbdB8qgruioJdkZ7" target="_blank" rel="noopener" style="color:var(--lemon);text-decoration:underline;font-weight:700">Google Maps ↗</a></span>
+            <span class="ln"><span>Phone / GCash Support</span><br><a href="tel:09937781038" style="color:#fff;font-weight:600;text-decoration:underline">0993 778 1038</a> · <a href="mailto:countrylemons.ph@gmail.com" style="color:#D4D0B8;text-decoration:underline">countrylemons.ph@gmail.com</a></span>
+            <span class="ln"><span>Store Hours</span><br>Mon–Sat · 10:00 AM – 5:00 PM (Closed Sundays)</span>
+            <span class="ln"><span>Accepted Payment</span><br>GCash Verified Merchant (Send Money / QR)</span>
+          </div>
+        </div>
+        <div class="ft-bot">
+          <span>© <span id="yr">2026</span> Country Lemons. All rights reserved.</span>
+          <div style="display:flex;gap:18px;flex-wrap:wrap;align-items:center">
+            <button type="button" data-action="open-policy-modal" style="background:none;border:none;padding:0;font:inherit;cursor:pointer;text-decoration:underline">Privacy &amp; Pickup Policy</button>
+            <a href="admin.html" style="text-decoration:underline">Admin POS</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Mobile Bottom Tabbar -->
+    <nav class="tabbar" id="tabbar" aria-label="Mobile Navigation"></nav>
+  </div>
+
+  <!-- Notification Toasts & Confirmation Modal -->
+  <div id="toasts" aria-live="polite"></div>
+  <div id="modal" role="dialog" aria-modal="true" aria-label="Confirmation"></div>
+
+  <!-- Interactive Roulette Intro Animation -->
+  <div class="ld" id="ld" role="status" aria-label="Loading Country Lemons">
+    <canvas id="ldc" aria-hidden="true"></canvas>
+    <div class="ld-copy" aria-hidden="true">
+      <div class="ld-title" id="ldt"></div>
+      <p class="ld-tag">It’s Country Lemon Time.</p>
+    </div>
+  </div>
+
+  <!-- JavaScript Modules in Dependency Order -->
+  <script src="assets/js/utils.js?v=15"></script>
+  <script src="assets/js/data.js?v=15"></script>
+  <script src="assets/js/storage.js?v=15"></script>
+  <script src="assets/js/customer.js?v=15"></script>
+</body>
+</html>

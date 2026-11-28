@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#121210">
+  <title>Country Lemons – Store Management &amp; Owner Dashboard</title>
+  <meta name="description" content="Administrative control center for Country Lemons. Real-time order queue management, kitchen prep schedules, inventory tracking, and product photo updates.">
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/jpeg" href="assets/img/logo.jpg">
+  <link rel="apple-touch-icon" href="assets/img/logo.jpg">
+
+  <!-- Typography: Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Fraunces:ital,opsz,wght@1,9..144,500&display=swap" rel="stylesheet">
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="assets/css/style.css?v=9">
+</head>
+<body class="admin">
+  <!-- Accessible Skip Link -->
+  <a class="skip" href="#admin-root">Skip to admin workspace</a>
+
+  <!-- Admin Dynamic Root Container -->
+  <div id="admin-root"></div>
+
+  <!-- Notification Toasts & Confirmation Modal -->
+  <div id="toasts" aria-live="polite"></div>
+  <div id="modal" role="dialog" aria-modal="true" aria-label="Confirmation"></div>
+  <div id="product-modal" role="dialog" aria-modal="true" aria-labelledby="product-modal-title" style="display:none"></div>
+
+  <!-- JavaScript Modules in Dependency Order -->
+  <script src="assets/js/utils.js?v=14"></script>
+  <script src="assets/js/data.js?v=14"></script>
+  <script src="assets/js/storage.js?v=14"></script>
+  <script src="assets/js/admin.js?v=14"></script>
+</body>
+</html>
